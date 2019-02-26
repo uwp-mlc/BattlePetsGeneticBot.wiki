@@ -11,6 +11,9 @@ After many generations the ai starts to noticeably improve at the task it was gi
 **## NEAT-Python**
 Neat python uses a config file to specify the structure and changing parameters of each agent.
 
-The config can be loaded with `pyhton config = neat.Config(neat.DefaultGenome, neat.DefaultReproduction,
-                         neat.DefaultSpeciesSet, neat.DefaultStagnation,
-                         config_file)`
+The config can be loaded with (note)
+```python 
+config = neat.Config(neat.DefaultGenome, neat.DefaultReproduction,
+                     neat.DefaultSpeciesSet, neat.DefaultStagnation,
+                     config_file)```
+
