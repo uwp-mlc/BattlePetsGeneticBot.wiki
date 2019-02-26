@@ -1,4 +1,4 @@
-# **Neuroevolution of Augmenting Topologies or NEAT**
+## **Neuroevolution of Augmenting Topologies or NEAT**
 
 This technique uses evolutionary concepts to create an ai.
 
@@ -8,3 +8,9 @@ For each training iteration (or generation) there are many agents and the agents
 
 After many generations the ai starts to noticeably improve at the task it was given.
 
+**## NEAT-Python**
+Neat python uses a config file to specify the structure and changing parameters of each agent.
+
+The config can be loaded with `pyhton config = neat.Config(neat.DefaultGenome, neat.DefaultReproduction,
+                         neat.DefaultSpeciesSet, neat.DefaultStagnation,
+                         config_file)`
